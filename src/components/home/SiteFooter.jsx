@@ -28,6 +28,7 @@ export default function SiteFooter() {
           <div className="flex items-center gap-5">
             <a href="/ideas" className="hover:text-foreground transition">Explore ideas</a>
             <a href="/about" className="hover:text-muted-foreground transition">About</a>
+            <a href="/prompts" className="hover:text-muted-foreground transition">Free prompts</a>
             <a href="/privacy" className="hover:text-muted-foreground transition">Privacy</a>
             <a href="/terms" className="hover:text-muted-foreground transition">Terms</a>
             <a href="/contact" className="hover:text-muted-foreground transition">Contact</a>
