@@ -43,6 +43,7 @@ import ProjectsPipeline from '@/pages/admin/ProjectsPipeline';
 import ClientIntakeForm from '@/pages/ClientIntakeForm';
 import CaseStudy from '@/pages/LegacyIdeaRedirect';
 import About from '@/pages/About';
+import Prompts from '@/pages/Prompts';
 import Solutions from '@/pages/Solutions';
 import Ideas from '@/pages/Ideas';
 import Feedback from '@/pages/Feedback';
@@ -119,6 +120,7 @@ const AuthenticatedApp = () => {
       <Route path="/book-call" element={<BookCall />} />
       <Route path="/contact" element={<Contact />} />
       <Route path="/about" element={<About />} />
+      <Route path="/prompts" element={<Prompts />} />
       <Route path="/solutions" element={<Solutions />} />
       <Route path="/ideas" element={<Ideas />} />
       <Route path="/feedback" element={<Feedback />} />
