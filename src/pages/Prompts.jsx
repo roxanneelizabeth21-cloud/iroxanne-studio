@@ -58,7 +58,7 @@ function PromptCard({ item }) {
           {copied ? 'Copied' : 'Copy prompt'}
         </button>
       </div>
-      <pre className="mt-4 whitespace-pre-wrap rounded-xl bg-muted p-4 text-[14.5px] leading-relaxed" style={{ fontFamily: "'Inter', sans-serif" }}>
+      <pre className="mt-4 whitespace-pre-wrap rounded-xl border border-[#203d39]/10 bg-[#f4f1e8] p-4 text-[14.5px] leading-relaxed text-[#203d39]" style={{ fontFamily: "'Inter', sans-serif" }}>
         {item.prompt}
       </pre>
     </article>
